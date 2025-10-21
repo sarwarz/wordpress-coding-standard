@@ -1,0 +1,30 @@
+1/ install php    check  php -v
+2/ install composer   check = composer -v
+3/ install phpcs globally
+composer global require "squizlabs/php_codesniffer=*"
+      check = phpcs --version
+      take time
+
+4/ install wpcs / wordpress coding standard
+composer global require wp-coding-standards/wpcs
+      check = phpcs -i
+
+5/ install phpcs extands vscode by shevaua
+
+6/ install php sniffer & Beautifier by Sameul Hilsom
+
+7/ Add the code in settings.json
+
+    "phpcs.standard": "WordPress",
+    "phpsab.allowedAutoRulesets": [
+    ".phpcs.xml",
+    ".phpcs.xml.dist",
+    "phpcs.xml",
+    "phpcs.xml.dist",
+    "phpcs.ruleset.xml",
+    "ruleset.xml"
+  ],
+  "phpsab.standard": "WordPress",
+    "[php]": {
+    "editor.defaultFormatter": "valeryanm.vscode-phpsab"
+  },
